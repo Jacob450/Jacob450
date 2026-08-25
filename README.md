@@ -1,16 +1,34 @@
-## Hi there 👋
+Hi, I'm Jacob Perez👋
 
-<!--
-**Jacob450/Jacob450** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Science student at the University of Michigan-Dearborn pursuing my B.S. in Computer Science. I'm interested in software engineering, computer graphics, AI, and systems programming.I enjoy building software and exploring how things work under the hood, particularly with C++, C#, and Java.
 
-Here are some ideas to get you started:
+## 🚀 Currently Working On
+- OpenGL
+- Certifications
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Technologies
+
+### Languages
+C++ • C# • Java • JavaScript • SQL
+
+### Frameworks & Platforms
+Unity • Android Studio • Windows Desktop Development
+
+### Currently Learning
+OpenGL • GLSL • Python • AI/ML
+
+## 🎓 Education
+U-M Dearborn
+Monroe County Community College
+
+## 📚 Certifications & Learning
+Google AI
+Google IT Automation with Python
+
+## 🎯 Interests
+Computer Graphics
+AI
+Software Engineering
+Systems Programming
+
+## 📫 Contact
